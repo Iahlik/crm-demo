@@ -2,7 +2,7 @@
 
 Demo interactivo de un CRM multi-empresa desarrollado con React + TypeScript. Esta versión funciona **completamente sin backend**: todas las llamadas a la API son interceptadas por una capa mock en memoria con datos de ejemplo, por lo que puedes crear, editar y mover leads libremente — al recargar la página todo vuelve al estado inicial.
 
-**🔗 Demo en vivo:** [https://TU-URL.vercel.app](https://TU-URL.vercel.app)
+**🔗 Demo en vivo:** [https://crm-demo-brown.vercel.app](https://crm-demo-brown.vercel.app/)
 
 **Credenciales:** `demo@crm.cl` / `demo123` (o el botón "⚡ Entrar como demo")
 
